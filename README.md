@@ -137,8 +137,3 @@ Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou à
 
 ## Licence
 
-
-
-## Remerciements
-
-Projet développé dans le cadre de **NUMeNAT** (Numériser la Nature).
