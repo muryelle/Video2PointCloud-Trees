@@ -19,7 +19,7 @@ Le pipeline intègre de manière automatisée les étapes suivantes :
 
 ## Applications mobiles
 
-- **[SW Maps]([https://play.google.com/store/apps/details?id=np.com.softwel.swmaps&hl=fr])** couplé à un GPS de précision
+- **[SW Maps](https://play.google.com/store/apps/details?id=np.com.softwel.swmaps&hl=fr)** couplé à un GPS de précision
   - Tracé GPS , précision centimétrique
 
 - **[Sensor Logger](https://www.tszheichoi.com/sensorlogger)**
