@@ -1,0 +1,1 @@
+video_extensions = '.mp4', '.mov', '.avi', '.mkv', '.flv', '.wmv'
