@@ -98,7 +98,7 @@ python tree3dmodelisation.py \
 
 ## Auteurs
 
-- **Murielle HOUNGAN** - UMR 6554-LETG Rennes - murielle.houngan@gmail.com
+- **Murielle HOUNGAN** - murielle.houngan@gmail.com
 - 
 
 ## Contribuer
