@@ -129,7 +129,7 @@ f'colmap model_aligner --input_path {os.path.join(dataset_path, "dense_txt")} \
 
 ## Auteurs
 
-- **Murielle HOUNGAN** - murielle.houngan@gmail.com
+- **Murielle HOUNGAN**
 - 
 
 ## Contribuer
