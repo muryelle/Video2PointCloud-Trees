@@ -1,0 +1,9 @@
+numpy
+pandas
+opencv-python
+Pillow
+piexif
+ffmpeg-python
+ultralytics
+plyfile
+pyproj
