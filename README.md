@@ -16,6 +16,17 @@ Le pipeline intègre de manière automatisée les étapes suivantes :
 6. Export des nuages de points aux formats txt/laz
 7. Génération d'un fichier de synthèse
 
+
+## Applications mobiles
+
+- **[SW Maps](https://www.swmaps.app/)** couplé à un GPS de précision
+  - Tracé GPS , précision centimétrique
+
+- **[Sensor Logger](https://www.tszheichoi.com/sensorlogger)**
+  - Orientation (Device orientation : qz,qy,qx,qw,roll,pitch,yaw )
+  - Location (GPS Coordinates  **GPS interne du smartphone** (précision métrique)
+  - Fréquence d'échantillonnage : [ Hz]
+
 ## Structure du projet
 
 ```
