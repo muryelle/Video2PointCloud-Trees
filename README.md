@@ -103,9 +103,29 @@ python tree3dmodelisation.py \
 6. **Export** des nuages de points aux formats txt/laz
 
 ## Notes
+### Choix de la source GPS pour le géoréférencement
 
-- Le script est modulaire et peut être adapté à différents outils de collecte
-- Les formats de sortie peuvent être étendus (OBJ, PLY, etc.)
+Vous pouvez utiliser la source GPS de votre choix pour le géoréférencement :
+- **GPS externe (SW Maps)** → Précision centimétrique (par défaut)
+- **GPS interne (Sensor Logger)** → Précision métrique 
+
+Pour basculer entre les deux sources, modifiez la fonction ModelEcef de tree3dmodelisation.py
+ :
+```python
+# Option 1 : GPS externe haute précision (par défaut)
+f'colmap model_aligner --input_path {os.path.join(dataset_path, "dense_txt")} \
+  --output_path {os.path.join(dataset_path, "ecef")} \
+  --ref_images_path {gps_path} \
+  --ref_is_gps 1 --alignment_type ecef --alignment_max_error 3.0'
+
+# Option 2 : GPS interne smartphone (remplacer gps_path par sensor_smartphone_gps_file_path)
+f'colmap model_aligner --input_path {os.path.join(dataset_path, "dense_txt")} \
+  --output_path {os.path.join(dataset_path, "ecef")} \
+  --ref_images_path {sensor_smartphone_gps_file_path} \
+  --ref_is_gps 1 --alignment_type ecef --alignment_max_error 3.0'
+```
+- **Le script est modulaire et peut être adapté à différents outils de collecte**
+- **Les formats de sortie peuvent être étendus (OBJ, PLY, etc.)**
 
 ## Auteurs
 
