@@ -69,7 +69,7 @@ pip install -r requirements.txt
 python tree3dmodelisation.py \
     --project_path path/to/the/project/folder \
     --fps 2 \
-    --time_offset '01:00:00.000000' \
+    --time_offset 01:00:00.000000 \
     --tracking_file GPS.csv \
     --orientation_file orientation.csv \
     --location_file location.csv \
