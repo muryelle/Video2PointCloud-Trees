@@ -210,7 +210,7 @@ Pour des estimations plus approfondies et des paramètres morphologiques détail
         <img src="docs/adqsm.gif" alt="Démonstration AdQSM" width="600">
       </td>
       <td align="center">
-        <img src="docs/adqsm.gif" alt="Démonstration AdQSM" width="600">
+        <img src="docs/.gif" alt="Démonstration AdQSM" width="600">
       </td>
     </tr>
   </table>
